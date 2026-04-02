@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mode de paiement - ADELARD Hôtel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>ADELARD Hôtel</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="a_propos.html">À propos</a></li>
+        <li><a href="reservation.html">Réservation</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <h2>Mode de paiement</h2>
+    <ul id="modes_paiement">
+      <li><button onclick="afficherBoutons()">Par carte</button></li>
+      <li><button onclick="afficherBoutons()">Par M-pesa</button></li>
+      <li><button onclick="afficherBoutons()">Par Airtel-money</button></li>
+      <li><button onclick="afficherBoutons()">Par orange-money</button></li>
+      <li><button onclick="afficherBoutons()">Par Afri-money</button></li>
+    </ul>
+    <div id="boutons" style="display: none;">
+      <button id="confirmer" onclick="window.location.href='confirmation.html'">Confirmer</button>
+      <button id="annuler" onclick="window.location.href='reservation.html'">Annuler</button>
+    </div>
+  </div>
+  <script>
+    function afficherBoutons() {
+      document.getElementById('boutons').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
